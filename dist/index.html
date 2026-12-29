@@ -19,7 +19,13 @@ footer{color:#b4aac8;font-size:11px;letter-spacing:0;margin-top:12px}#hint{font:
 </style>
 <main><header><div><small>☾ НОЧНАЯ СМЕНА</small><h1>Тест Тьюринга</h1></div><nav><button id="pause" aria-label="Пауза" hidden>Ⅱ</button><button id="reset" aria-label="Сначала" title="Сначала"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></svg></button></nav></header>
 <figure role="img" aria-label="Сонный программист перед ноутбуком с логотипом ChatGPT"></figure>
-<section><article><label id="who"></label><p id="q"></p></article><article aria-live="polite"><label id="bot"></label><p id="a"></p></article><aside><i id="bar"></i></aside><button id="go"></button><footer><span id="hint"></span><span>v1.0.1</span></footer></section></main>
+<section><article><label id="who"></label><p id="q"></p></article><article aria-live="polite"><label id="bot"></label><p id="a"></p></article><aside><i id="bar"></i></aside><button id="go"></button><footer><span id="hint"></span><span>v1.1.0</span></footer></section></main>
+
+<link rel="stylesheet" href="jam.css">
+<link rel="stylesheet" href="game-ui.css">
+<script src="jam.js"></script>
+<script src="game-ui.js"></script>
+<script src="messages.js"></script>
 <script>
 const $=id=>document.getElementById(id),go=$('go'),pause=$('pause'),pick=x=>x[Math.floor(Math.random()*x.length)]
 const cards=[

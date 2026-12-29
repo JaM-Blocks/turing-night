@@ -1,0 +1,89 @@
+/* Compact language picker. Keep the game canvas and its controls in place. */
+#jam-tools {
+  position: fixed;
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  pointer-events: auto;
+  touch-action: manipulation;
+  font:
+    700 13px/1 system-ui,
+    sans-serif;
+  color-scheme: light;
+  right: max(7px, env(safe-area-inset-right));
+  top: max(7px, env(safe-area-inset-top));
+  flex-direction: row-reverse;
+}
+#jam-tools #jam-open,
+#jam-tools #jam-settings {
+  box-sizing: border-box;
+  position: static;
+  margin: 0;
+  background: #242044f5;
+  border: 1px solid #ffffff69;
+  box-shadow: 0 2px 9px #0e0a272e;
+  border-radius: 14px;
+  padding: 4px;
+  font:
+    700 13px/1 system-ui,
+    sans-serif;
+  color: #fff;
+  text-shadow: none;
+  width: auto;
+  height: auto;
+}
+#jam-tools #jam-open {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 46px;
+  height: 38px;
+  min-height: 38px;
+  cursor: pointer;
+  letter-spacing: 0;
+  touch-action: manipulation;
+}
+#jam-open::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: translateY(-1px) rotate(45deg);
+}
+#jam-open[data-speaking="true"]::after {
+  color: #81ffd1;
+}
+#jam-open[aria-expanded="true"]::after {
+  transform: translateY(2px) rotate(225deg);
+}
+#jam-tools #jam-settings[hidden] {
+  display: none;
+}
+#jam-tools .jam-options button {
+  position: static;
+  width: auto;
+  height: auto;
+  flex: none;
+  transform: none;
+  text-shadow: none;
+  box-shadow: none;
+  text-transform: none;
+  opacity: 1;
+}
+#jam-tools .jam-options button[disabled] {
+  opacity: 0.55;
+}
+#jam-tools button:focus-visible {
+  outline: 3px solid #ffbd52;
+  outline-offset: 1px;
+}
+#jam-tools svg {
+  width: 17px;
+  height: 17px;
+  position: static;
+}
+
+#jam-tools{top:max(79px,calc(env(safe-area-inset-top) + 79px));left:max(7px,env(safe-area-inset-left));right:auto;flex-direction:row;}

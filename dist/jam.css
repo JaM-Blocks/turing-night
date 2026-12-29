@@ -1,0 +1,74 @@
+.jam-options,
+.jam-languages,
+.jam-options button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  gap: 7px;
+  box-sizing: border-box;
+}
+.jam-options {
+  --ink-jam: #40375c;
+  --bg-jam: #f1f0f8;
+  --active-jam: #5842d6;
+  --on-jam: #fff;
+  color: var(--ink-jam);
+}
+.jam-options .jam-languages {
+  gap: 0;
+  background: var(--bg-jam);
+  border-radius: 13px;
+  padding: 3px;
+}
+.jam-options button,
+.jam-options button[aria-pressed] {
+  margin: 0;
+  min-height: 38px;
+  min-width: 41px;
+  border: 0;
+  border-radius: 10px;
+  padding: 5px 8px;
+  font:
+    700 13px/1.1 system-ui,
+    sans-serif;
+  letter-spacing: 0;
+  cursor: pointer;
+  background: transparent;
+  color: var(--ink-jam);
+  white-space: nowrap;
+  touch-action: manipulation;
+}
+.jam-options button[data-read] {
+  border-radius: 13px;
+  padding: 6px 12px;
+  min-height: 44px;
+  background: var(--bg-jam);
+}
+.jam-options button[aria-pressed="true"] {
+  background: var(--active-jam);
+  color: var(--on-jam);
+}
+.jam-options button[data-read] i {
+  display: block;
+  border: 1.6px solid currentColor;
+  border-radius: 50%;
+  width: 9px;
+  height: 9px;
+}
+.jam-options button[data-read][aria-pressed="true"] i {
+  background: currentColor;
+}
+.jam-options button:focus-visible {
+  outline: 3px solid #ec8b28;
+  outline-offset: 1px;
+}
+.jam-options button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+@media (hover: hover) {
+  .jam-options button:hover {
+    box-shadow: inset 0 0 0 2px currentColor;
+  }
+}
